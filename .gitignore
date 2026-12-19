@@ -1,0 +1,44 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Jupyter runtime
+.jupyter_runtime/
+
+# RadarScenes original dataset
+radar_data/
+radarscenes/
+
+# Generated data
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pkl
+*.pickle
+
+# Generated model files
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Outputs
+radar_fyp/outputs/results/
+radar_fyp/outputs/figures/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
